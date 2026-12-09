@@ -82,23 +82,25 @@ Sustainable City, Dubai South, and Damac Hills 2 deliver 9%+ rental yields, whil
 
 ```
 ├── data/
-│   ├── raw/                    # Original Kaggle CSVs
+│   ├── Raw/                    # Original Kaggle CSVs
 │   └── processed/              # Cleaned fact + dimension tables
 ├── notebooks/
 │   └── dubai_real_estate.ipynb # Cleaning, star schema construction, matplotlib validation
 ├── sql/
 │   └── analysis_queries.sql    # All SQL queries used for validation
-├── dashboard/
+├── power bi/
 │   └── Dubai_Real_Estate_Analysis.pbix
+├── Screenshots/                # Dashboard page screenshots
 ├── findings.md                 # Full findings log with methodology notes
 └── README.md
-
+```
 
 ---
 
 ## 👤 About
 
-Built by **Sufiyan** — MCA student and aspiring data analyst based in Chennai, currently open to data analyst roles and relocation to Dubai.
+Built by **Abu Suffiyan**, MCA graduate (2026) and Data Analyst based in Dubai, UAE, open to work immediately.
 
+- Portfolio: [sufsaura.github.io](https://sufsaura.github.io)
 - GitHub: [sufsaura](https://github.com/sufsaura)
-- LinkedIn: [abu-sufiyan-8a233](https://linkedin.com/in/abu-sufiyan0521)
+- LinkedIn: [abu-sufiyan0521](https://linkedin.com/in/abu-sufiyan0521)
